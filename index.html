@@ -3,519 +3,754 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BAMEDAN – Bata Merah Berkualitas Kirim Seluruh Jawa</title>
+  <title>BAMEDAN – Bata Merah Tiudan, Gondang, Tulungagung</title>
   
-  <!-- SEO Meta Tags -->
-  <meta name="description" content="Produsen bata merah berkualitas tinggi untuk konstruksi kokoh. Harga bersaing dan siap kirim ke Jakarta, Bandung, Semarang, Surabaya, dan seluruh Pulau Jawa. Hubungi kami sekarang via WhatsApp!">
-  <meta name="keywords" content="bata merah, supplier bata jawa, bamedan, bata merah press, bata merah berkualitas, bata merah murah, kontraktor jawa">
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="BAMEDAN memproduksi Bata Merah Tiudan berkualitas tinggi dari tanah liat pilihan dengan inovasi pemanfaatan sekam padi dan abu dalam proses pembakaran di Gondang, Tulungagung.">
+  <meta name="keywords" content="Bata Merah Tiudan, BAMEDAN, Bata Merah Tulungagung, Bata Merah Gondang, Supplier Bata Merah, Pabrik Bata Merah Jawa Timur">
   <meta name="author" content="BAMEDAN">
   
-  <!-- Open Graph / Facebook -->
+  <!-- Open Graph -->
+  <meta property="og:title" content="BAMEDAN – Bata Merah Tiudan Tulungagung">
+  <meta property="og:description" content="Dibuat dari Tanah, Tumbuh dari Inovasi. Bata merah berkualitas dari Tiudan, Gondang, Tulungagung.">
+  <meta property="og:image" content="assets/hero_bricks_stack.jpg">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://bamedan.com/">
-  <meta property="og:title" content="BAMEDAN – Bata Merah Berkualitas Kirim Seluruh Jawa">
-  <meta property="og:description" content="Produsen bata merah berkualitas tinggi untuk konstruksi kokoh. Harga bersaing dan siap kirim ke Jakarta, Bandung, Semarang, Surabaya, dan seluruh Pulau Jawa. Hubungi kami sekarang via WhatsApp!">
-  <meta property="og:image" content="assets/hero_brick_house.png">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="BAMEDAN – Bata Merah Berkualitas Kirim Seluruh Jawa">
-  <meta property="twitter:description" content="Produsen bata merah berkualitas tinggi untuk konstruksi kokoh. Harga bersaing dan siap kirim ke Jakarta, Bandung, Semarang, Surabaya, dan seluruh Pulau Jawa. Hubungi kami sekarang via WhatsApp!">
-  <meta property="twitter:image" content="assets/hero_brick_house.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/bata_close_up.png">
+  <link rel="icon" type="image/jpeg" href="assets/two_bricks_stack.jpg">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   
-  <!-- CSS Stylesheet -->
+  <!-- Leaflet CSS for Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  
+  <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="style.css">
-  
-  <!-- FontAwesome for Social Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-  <!-- JSON-LD LocalBusiness Schema -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "BAMEDAN",
-    "image": "assets/hero_brick_house.png",
-    "@id": "https://bamedan.com/#localbusiness",
-    "url": "https://bamedan.com/",
-    "telephone": "+6285784811125",
-    "priceRange": "$$",
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "ID",
-      "addressRegion": "Pulau Jawa"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "-7.250445",
-      "longitude": "112.768845"
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "07:00",
-      "closes": "18:00"
-    },
-    "sameAs": [
-      "https://www.instagram.com/bamedan33"
-    ]
-  }
-  </script>
 </head>
 <body>
 
-  <!-- Floating Navigation Header -->
-  <header id="main-header">
-    <div class="logo-container">
-      <span class="logo-text">BAMEDAN</span>
+  <!-- ====================================================
+       1. HEADER & NAVBAR
+       ==================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrapper">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo">
+        <div class="logo-icon">
+          <i class="fas fa-cubes"></i>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-title">BAMEDAN</span>
+          <span class="logo-subtitle">BATA MERAH TIUDAN</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="#hero" class="nav-link active">Beranda</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang Kami</a></li>
+          <li><a href="#produk" class="nav-link">Produk</a></li>
+          <li><a href="#proses" class="nav-link">Proses Produksi</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#pemesanan" class="nav-link">Pemesanan</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header CTA Button -->
+      <a href="https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20ingin%20tanya%20harga%20dan%20ketersediaan%20Bata%20Merah%20Tiudan." target="_blank" class="nav-cta wa-link">
+        <i class="fas fa-phone-alt"></i> Tanya Harga
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka Menu">
+        <i class="fas fa-bars"></i>
+      </button>
     </div>
-    <nav>
-      <ul>
-        <li><a href="#hero">Beranda</a></li>
-        <li><a href="#keunggulan">Keunggulan</a></li>
-        <li><a href="#galeri">Galeri</a></li>
-        <li><a href="#pengiriman">Pengiriman</a></li>
-        <li><a href="#testimoni">Testimoni</a></li>
-      </ul>
-    </nav>
-    <a href="#" class="nav-cta-btn wa-link" target="_blank">Pesan Sekarang</a>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="hero-container">
+  <!-- ====================================================
+       2. HERO SECTION
+       ==================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-grid">
       <div class="hero-content">
-        <div class="hero-badge">
-          <span></span> Update Terbaru & Pengiriman Aktif
-        </div>
-        <h1>Bata Merah Premium untuk Bangunan <span class="serif-italic">Kokoh & Estetis</span></h1>
-        <p>Bata merah padat presisi berkualitas tinggi, diproduksi langsung dari tanah liat pilihan. Siap dikirim dengan armada mandiri ke seluruh wilayah di Pulau Jawa.</p>
-        <div class="cta-group">
-          <a href="#" class="btn-primary wa-link" target="_blank">
-            <i class="fab fa-whatsapp"></i> Hubungi via WhatsApp
+        <h1>BATA MERAH<br>TIUDAN</h1>
+        <span class="script-font">Dibuat dari Tanah, Tumbuh dari Inovasi.</span>
+        <p class="hero-description">
+          Bata merah produksi Tiudan, Gondang, Tulungagung yang dibuat dari tanah liat dengan inovasi pemanfaatan sekam padi dan abu dalam proses pembakaran.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20ingin%20tanya%20harga%20dan%20ketersediaan%20Bata%20Merah%20Tiudan." target="_blank" class="btn-primary-wa wa-link">
+            <i class="fab fa-whatsapp"></i> Tanya Harga via WhatsApp
           </a>
-          <a href="#keunggulan" class="btn-secondary">
-            Pelajari Keunggulan
+          <a href="#proses" class="btn-outline">
+            Lihat Proses Produksi <i class="fas fa-arrow-down" style="font-size: 0.8rem; margin-left: 4px;"></i>
           </a>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="floating-hero-card">
-          <div class="card-header">
-            <span class="status">LAYANAN AKTIF</span>
-            <i class="fas fa-truck-moving" style="color: var(--primary-red);"></i>
-          </div>
-          <div class="metric">15.000+</div>
-          <div class="label">Kapasitas Produksi Harian</div>
-          <div class="progress-bar">
-            <div class="progress-fill"></div>
-          </div>
-          <div class="card-footer">
-            <i class="fas fa-check-circle" style="color: #2e7d32;"></i>
-            <span>98% Pengiriman Tepat Waktu</span>
+
+      <div class="hero-image-wrapper">
+        <img src="assets/hero_bricks_stack.jpg" alt="Bata Merah Tiudan Tulungagung BAMEDAN" class="hero-main-img" loading="eager">
+        <!-- Floating Overlay Badge -->
+        <div class="hero-floating-badge">
+          <div class="badge-tag">PRODUK UTAMA</div>
+          <div class="badge-title">Bata Merah</div>
+          <div class="badge-location">
+            <i class="fas fa-map-marker-alt" style="color: var(--color-primary);"></i>
+            <span>Tiudan, Gondang, Tulungagung</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Instagram & Social Proof Section -->
-  <section class="social-proof">
-    <div class="social-proof-container">
-      <div class="stats-grid">
-        <div class="stat-item">
-          <span class="stat-num" id="stat-posts">0</span>
-          <span class="stat-label">Postingan</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-num" id="stat-followers">0</span>
-          <span class="stat-label">Pengikut</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-num" id="stat-following">0</span>
-          <span class="stat-label">Mengikuti</span>
-        </div>
-      </div>
-      <div class="social-profile-card">
-        <div class="avatar-group" id="followers-avatars">
-          <!-- Avatars loaded dynamically from JS -->
-        </div>
-        <div class="social-card-text">
-          Diikuti oleh <span id="follower-names">...</span> & 14 lainnya di Instagram <a href="https://www.instagram.com/bamedan33" target="_blank" style="color: var(--primary-red); text-decoration: none; font-weight: 700;">@bamedan33</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Keunggulan Section -->
-  <section class="features section-padding" id="keunggulan">
-    <div class="section-title-wrapper">
-      <span class="section-subtitle">KENAPA BAMEDAN?</span>
-      <h2 class="section-title">Kualitas Konstruksi Terbaik Mulai dari Bata Pilihan</h2>
-    </div>
-    
-    <div class="features-grid">
-      <!-- Feature 1 -->
-      <div class="feature-card">
-        <div class="feature-icon-wrapper">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
-        </div>
-        <h3>Bata Merah Presisi</h3>
-        <p>Bentuk yang seragam dan sudut presisi memudahkan proses penyusunan dinding secara rapi, hemat semen perekat, dan menghasilkan struktur yang lebih rata.</p>
-      </div>
-
-      <!-- Feature 2 -->
-      <div class="feature-card">
-        <div class="feature-icon-wrapper">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-        </div>
-        <h3>Tahan Cuaca & Api</h3>
-        <p>Telah melalui proses pembakaran sempurna bersuhu tinggi, menghasilkan bata yang tahan terhadap iklim tropis ekstrem, tidak mudah lembab, dan tahan api.</p>
-      </div>
-
-      <!-- Feature 3 -->
-      <div class="feature-card">
-        <div class="feature-icon-wrapper">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
-        </div>
-        <h3>Kirim Seluruh Pulau Jawa</h3>
-        <p>Dengan armada truk pengiriman sendiri, kami menjamin pesanan sampai langsung ke alamat proyek Anda di Jabodetabek, Jawa Barat, Tengah, hingga Timur.</p>
-      </div>
-
-      <!-- Feature 4 -->
-      <div class="feature-card">
-        <div class="feature-icon-wrapper">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-        </div>
-        <h3>Harga Grosir Bersaing</h3>
-        <p>Dapatkan harga langsung dari produsen pertama tanpa perantara. Tersedia diskon khusus untuk pemesanan skala proyek besar dan developer properti.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Product Gallery Section -->
-  <section class="gallery section-padding" id="galeri">
-    <div class="section-title-wrapper">
-      <span class="section-subtitle">PRODUK & AKTIVITAS</span>
-      <h2 class="section-title">Dokumentasi Galeri Hasil Produksi & Distribusi</h2>
-    </div>
-
-    <div class="gallery-grid">
-      <!-- Card 1 -->
-      <div class="gallery-card">
-        <div class="gallery-image-container">
-          <span class="gallery-badge">Terlaris</span>
-          <img src="assets/bata_close_up.png" alt="Bata Merah BAMEDAN Close Up" loading="lazy">
-        </div>
-        <div class="gallery-content">
-          <h3>Bata Merah Press Premium</h3>
-          <p class="gallery-description">Bata merah bertekstur padat dan berpori mikro minimal. Sangat kuat menahan beban tekan bangunan bertingkat.</p>
-          <div class="gallery-action">
-            <div class="gallery-specs">
-              <span class="specs-label">Dimensi Standar</span>
-              <span class="specs-value">20 x 10 x 5 cm</span>
+  <!-- ====================================================
+       3. SECTION: LEBIH DARI SEKADAR BATA MERAH
+       ==================================================== -->
+  <section class="about-section" id="tentang">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="section-tag">LEBIH DARI SEKADAR BATA MERAH</span>
+        <p class="about-paragraph">
+          <strong>BAMEDAN</strong> merupakan usaha Bata Merah Tiudan yang berlokasi di Tiudan, Gondang, Tulungagung. Kami memproduksi bata merah dengan bahan utama tanah liat dan mengembangkan inovasi dalam proses pembakaran melalui pemanfaatan abu campuran dan sekam padi.
+        </p>
+        <div class="about-cards-row">
+          <!-- Card 1 -->
+          <div class="about-card">
+            <div class="about-card-icon">
+              <i class="fas fa-mountain"></i>
             </div>
-            <a href="#" class="gallery-btn wa-link" target="_blank">
-              Tanya Harga <i class="fas fa-arrow-right"></i>
-            </a>
+            <h4>Bahan Tanah Liat</h4>
+            <p>Bahan utama dalam proses pembuatan bata merah.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="about-card">
+            <div class="about-card-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h4>Pemanfaatan Sekam</h4>
+            <p>Sekam padi dimanfaatkan dalam proses pembakaran bata.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="about-card">
+            <div class="about-card-icon">
+              <i class="fas fa-fire-alt"></i>
+            </div>
+            <h4>Inovasi Pembakaran</h4>
+            <p>Penggunaan campuran abu dan sekam menjadi bagian dari inovasi proses produksi.</p>
           </div>
         </div>
       </div>
 
-      <!-- Card 2 -->
-      <div class="gallery-card">
-        <div class="gallery-image-container">
-          <span class="gallery-badge">Ready Stock</span>
-          <img src="assets/bata_tumpukan.png" alt="Tumpukan Bata Merah BAMEDAN" loading="lazy">
-        </div>
-        <div class="gallery-content">
-          <h3>Stok Melimpah di Gudang</h3>
-          <p class="gallery-description">Kami selalu menjaga ketersediaan kapasitas stok di depo produksi utama untuk mengantisipasi proyek mendadak Anda.</p>
-          <div class="gallery-action">
-            <div class="gallery-specs">
-              <span class="specs-label">Kapasitas Depo</span>
-              <span class="specs-value">100.000+ pcs</span>
-            </div>
-            <a href="#" class="gallery-btn wa-link" target="_blank">
-              Cek Stok <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
+      <div class="about-image">
+        <img src="assets/factory_shed.jpg" alt="Bengkel Produksi Bata Merah Tiudan BAMEDAN" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       4. SECTION: KENAPA MEMILIH BAMEDAN?
+       ==================================================== -->
+  <section class="why-section" id="kenapa">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">KENAPA MEMILIH BAMEDAN?</h2>
       </div>
 
-      <!-- Card 3 -->
-      <div class="gallery-card">
-        <div class="gallery-image-container">
-          <span class="gallery-badge">Siap Kirim</span>
-          <img src="assets/bata_pengiriman.png" alt="Pengiriman Bata Merah BAMEDAN" loading="lazy">
-        </div>
-        <div class="gallery-content">
-          <h3>Pengiriman Aman & Cepat</h3>
-          <p class="gallery-description">Armada logistik terpercaya siap mengirimkan bata dengan metode penataan rapi untuk meminimalisir bata pecah.</p>
-          <div class="gallery-action">
-            <div class="gallery-specs">
-              <span class="specs-label">Wilayah Layanan</span>
-              <span class="specs-value">Seluruh Pulau Jawa</span>
+      <div class="why-grid">
+        <!-- Feature 01 -->
+        <div class="why-card">
+          <div class="why-card-top">
+            <div class="why-icon-circle">
+              <i class="fas fa-map-pin"></i>
             </div>
-            <a href="#" class="gallery-btn wa-link" target="_blank">
-              Pesan Kirim <i class="fas fa-arrow-right"></i>
-            </a>
+            <span class="why-num">01</span>
           </div>
+          <h3>Produksi Lokal</h3>
+          <p>Diproduksi langsung di Tiudan, Gondang, Tulungagung.</p>
+        </div>
+
+        <!-- Feature 02 -->
+        <div class="why-card">
+          <div class="why-card-top">
+            <div class="why-icon-circle">
+              <i class="fas fa-layer-group"></i>
+            </div>
+            <span class="why-num">02</span>
+          </div>
+          <h3>Berbasis Tanah Liat</h3>
+          <p>Menggunakan tanah liat sebagai bahan utama pembuatan bata.</p>
+        </div>
+
+        <!-- Feature 03 -->
+        <div class="why-card">
+          <div class="why-card-top">
+            <div class="why-icon-circle">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <span class="why-num">03</span>
+          </div>
+          <h3>Ada Inovasi di Balik Produksi</h3>
+          <p>Pemanfaatan abu campuran dan sekam padi dalam proses pembakaran menjadi bagian dari inovasi BAMEDAN.</p>
+        </div>
+
+        <!-- Feature 04 -->
+        <div class="why-card">
+          <div class="why-card-top">
+            <div class="why-icon-circle">
+              <i class="fas fa-th-large"></i>
+            </div>
+            <span class="why-num">04</span>
+          </div>
+          <h3>Fokus pada Bata Merah</h3>
+          <p>BAMEDAN fokus pada satu produk utama: bata merah.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Area Pengiriman Section -->
-  <section class="delivery section-padding" id="pengiriman">
-    <div class="delivery-container">
-      <div class="delivery-text">
-        <span class="section-subtitle">JANGKAUAN DISTRIBUSI</span>
-        <h2>Pengiriman Cepat & Terpercaya ke Seluruh Pulau Jawa</h2>
-        <p>BAMEDAN berkomitmen melayani pemesanan bata merah baik retail maupun grosir besar dengan jaminan keamanan muatan hingga ke lokasi proyek di provinsi berikut:</p>
-        
-        <div class="region-grid">
-          <div class="region-card">
-            <div class="region-marker"><i class="fas fa-map-marker-alt"></i></div>
-            <h4>DKI Jakarta</h4>
-          </div>
-          <div class="region-card">
-            <div class="region-marker"><i class="fas fa-map-marker-alt"></i></div>
-            <h4>Jawa Barat</h4>
-          </div>
-          <div class="region-card">
-            <div class="region-marker"><i class="fas fa-map-marker-alt"></i></div>
-            <h4>Banten</h4>
-          </div>
-          <div class="region-card">
-            <div class="region-marker"><i class="fas fa-map-marker-alt"></i></div>
-            <h4>Jawa Tengah</h4>
-          </div>
-          <div class="region-card">
-            <div class="region-marker"><i class="fas fa-map-marker-alt"></i></div>
-            <h4>DI Yogyakarta</h4>
-          </div>
-          <div class="region-card">
-            <div class="region-marker"><i class="fas fa-map-marker-alt"></i></div>
-            <h4>Jawa Timur</h4>
-          </div>
-        </div>
-      </div>
+  <!-- ====================================================
+       5. SECTION: PRODUK BAMEDAN & QUICK ORDER BOX
+       ==================================================== -->
+  <section class="product-section" id="produk">
+    <div class="container product-split-grid">
       
-      <div class="delivery-map">
-        <div class="map-placeholder">
-          <!-- Abstract Custom Premium Java Map Silhouette in SVG -->
-          <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg">
-            <!-- Background grid lines for premium tech style -->
-            <defs>
-              <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(198, 40, 40, 0.03)" stroke-width="1"/>
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#grid)" rx="20" />
-            
-            <!-- Java Island Vector Outline Shape -->
-            <path d="M 50 110 C 80 100, 110 110, 130 95 C 150 80, 180 85, 200 90 C 220 95, 250 90, 270 100 C 290 110, 310 105, 330 115 C 350 125, 380 120, 410 130 C 440 140, 470 135, 500 145 C 530 155, 550 140, 560 150 C 570 158, 540 170, 520 165 C 500 160, 470 168, 440 160 C 410 152, 380 158, 350 150 C 320 142, 290 148, 260 140 C 230 132, 200 138, 170 130 C 140 122, 110 135, 80 130 C 60 125, 40 118, 50 110 Z" 
-                  fill="rgba(198, 40, 40, 0.08)" stroke="rgba(198, 40, 40, 0.3)" stroke-width="2" />
-            
-            <!-- Pulsating cities markings -->
-            <!-- Jakarta -->
-            <circle cx="120" cy="95" r="5" fill="var(--primary-red)"/>
-            <circle cx="120" cy="95" r="10" class="map-pulse"/>
-            <text x="120" y="80" font-size="10" font-weight="700" fill="var(--text-dark)" text-anchor="middle">Jakarta</text>
-            
-            <!-- Bandung -->
-            <circle cx="150" cy="115" r="5" fill="var(--primary-red)"/>
-            <circle cx="150" cy="115" r="10" class="map-pulse"/>
-            <text x="150" y="132" font-size="10" font-weight="700" fill="var(--text-dark)" text-anchor="middle">Bandung</text>
+      <!-- Left Terracotta Detail Card -->
+      <div class="product-detail-card">
+        <div class="product-top-row">
+          <div class="product-img-box">
+            <img src="assets/two_bricks_stack.jpg" alt="Bata Merah Tiudan Asli" loading="lazy">
+          </div>
+          <div class="product-titles">
+            <span class="prod-label">PRODUK BAMEDAN</span>
+            <h3>BATA MERAH</h3>
+            <span class="prod-sub">— Bata Merah Tiudan —</span>
+          </div>
+        </div>
 
-            <!-- Semarang -->
-            <circle cx="310" cy="120" r="5" fill="var(--primary-red)"/>
-            <circle cx="310" cy="120" r="10" class="map-pulse"/>
-            <text x="310" y="105" font-size="10" font-weight="700" fill="var(--text-dark)" text-anchor="middle">Semarang</text>
-
-            <!-- Yogyakarta -->
-            <circle cx="330" cy="142" r="5" fill="var(--primary-red)"/>
-            <circle cx="330" cy="142" r="10" class="map-pulse"/>
-            <text x="330" y="158" font-size="10" font-weight="700" fill="var(--text-dark)" text-anchor="middle">Yogyakarta</text>
-
-            <!-- Surabaya -->
-            <circle cx="470" cy="145" r="5" fill="var(--primary-red)"/>
-            <circle cx="470" cy="145" r="10" class="map-pulse"/>
-            <text x="470" y="130" font-size="10" font-weight="700" fill="var(--text-dark)" text-anchor="middle">Surabaya</text>
-          </svg>
+        <div class="product-spec-box">
+          <div class="spec-item">
+            <div class="spec-icon">
+              <i class="fas fa-cube"></i>
+            </div>
+            <div class="spec-info">
+              <span class="spec-title">Bahan utama</span>
+              <span class="spec-val">Tanah liat</span>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <div class="spec-info">
+              <span class="spec-title">Proses</span>
+              <span class="spec-val">Pembentukan &rarr; Pengeringan &rarr; Pembakaran</span>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="spec-info">
+              <span class="spec-title">Lokasi produksi</span>
+              <span class="spec-val">Tiudan, Gondang, Tulungagung</span>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Testimonials Section -->
-  <section class="testimonials section-padding" id="testimoni">
-    <div class="section-title-wrapper">
-      <span class="section-subtitle">TESTIMONI PELANGGAN</span>
-      <h2 class="section-title">Apa Kata Mereka Tentang Bata Merah BAMEDAN?</h2>
-    </div>
-
-    <div class="testimonial-container">
-      <div class="testimonial-card">
-        <div class="stars">
-          <i class="fas fa-star"></i>
-          <i class="fas fa-star"></i>
-          <i class="fas fa-star"></i>
-          <i class="fas fa-star"></i>
-          <i class="fas fa-star"></i>
-        </div>
-        <p class="testimonial-quote">"Bata merahnya padat, tidak gampang pecah waktu dibongkar dari truk. Pengiriman ke proyek kami di Bandung tepat waktu, sangat membantu menjaga schedule pengerjaan dinding perumahan. Pelayanan adminnya cepat tanggap."</p>
-        <div class="testimonial-author">Pak Hendra Wijaya</div>
-        <div class="testimonial-role">Kontraktor Proyek Hunian (Bandung, Jawa Barat)</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer Section -->
-  <footer>
-    <div class="footer-container">
-      <div class="footer-brand">
-        <h3>BAMEDAN</h3>
-        <p>Produsen dan supplier batu bata merah premium terpercaya di Indonesia. Bertekstur padat, presisi, kokoh, dan siap mendukung pembangunan konstruksi aman di seluruh Pulau Jawa.</p>
-        <div class="footer-social-links">
-          <a href="https://www.instagram.com/bamedan33" target="_blank" class="footer-social-btn">
-            <i class="fab fa-instagram"></i>
+      <!-- Right Cream Order Card -->
+      <div class="product-order-card">
+        <div class="order-card-header">
+          <h3>Butuh Bata Merah?</h3>
+          <p>Tanyakan harga dan ketersediaan kepada kami.</p>
+          <a href="https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20ingin%20tanya%20harga%20dan%20ketersediaan%20Bata%20Merah%20Tiudan." target="_blank" class="btn-order-wa wa-link">
+            <i class="fab fa-whatsapp"></i> Tanya Harga via WhatsApp
           </a>
         </div>
+
+        <div class="order-bottom-grid">
+          <ul class="order-checklist">
+            <li><i class="fas fa-check-circle"></i> Respon cepat</li>
+            <li><i class="fas fa-check-circle"></i> Harga bersaing</li>
+            <li><i class="fas fa-check-circle"></i> Pengiriman aman</li>
+            <li><i class="fas fa-check-circle"></i> Siap melayani Anda</li>
+          </ul>
+          <div class="order-pallet-box">
+            <img src="assets/brick_pallet.jpg" alt="Stok Palet Bata Merah BAMEDAN" class="order-pallet-img" loading="lazy">
+          </div>
+        </div>
       </div>
-      <div class="footer-links">
-        <h4>Tautan Cepat</h4>
-        <ul>
-          <li><a href="#hero">Beranda</a></li>
-          <li><a href="#keunggulan">Keunggulan</a></li>
-          <li><a href="#galeri">Galeri</a></li>
-          <li><a href="#pengiriman">Pengiriman</a></li>
-          <li><a href="#testimoni">Testimoni</a></li>
-        </ul>
+
+    </div>
+  </section>
+
+  <!-- ====================================================
+       6. SECTION: DARI TANAH MENJADI BATA (Process)
+       ==================================================== -->
+  <section class="process-section" id="proses">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">DARI TANAH MENJADI BATA</h2>
       </div>
-      <div class="footer-contact">
-        <h4>Hubungi Kami</h4>
-        <p><i class="fas fa-phone-alt"></i> WhatsApp: <a href="#" class="wa-link-text" target="_blank">+62 857-8481-1125</a></p>
-        <p><i class="fas fa-envelope"></i> Email: info@bamedan.com</p>
-        <p><i class="fas fa-map-marker-alt"></i> Lokasi Produksi: Pulau Jawa, Indonesia</p>
+
+      <div class="process-grid">
+        <!-- Step 01 -->
+        <div class="process-step-card">
+          <div class="step-number-badge">01</div>
+          <div class="step-img-box">
+            <img src="assets/brick_clay_soil.jpg" alt="Persiapan Tanah Liat" loading="lazy">
+          </div>
+          <h4>Persiapan Tanah</h4>
+          <p>Tanah liat dipilih dan diolah agar mendapatkan kualitas terbaik.</p>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="process-step-card">
+          <div class="step-number-badge">02</div>
+          <div class="step-img-box">
+            <img src="assets/brick_molding_step.jpg" alt="Pembentukan Bata" loading="lazy">
+          </div>
+          <h4>Pembentukan Bata</h4>
+          <p>Tanah dicetak menjadi bata dengan ukuran yang presisi.</p>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="process-step-card">
+          <div class="step-number-badge">03</div>
+          <div class="step-img-box">
+            <img src="assets/brick_drying_field.jpg" alt="Pengeringan Bata" loading="lazy">
+          </div>
+          <h4>Pengeringan</h4>
+          <p>Bata dijemur untuk mengurangi kadar air secara alami.</p>
+        </div>
+
+        <!-- Step 04 -->
+        <div class="process-step-card">
+          <div class="step-number-badge">04</div>
+          <div class="step-img-box">
+            <img src="assets/brick_kiln_stack.jpg" alt="Persiapan Pembakaran" loading="lazy">
+          </div>
+          <h4>Persiapan Pembakaran</h4>
+          <p>Bata yang sudah kering disusun rapi di dalam tungku pembakaran.</p>
+        </div>
+
+        <!-- Step 05 -->
+        <div class="process-step-card">
+          <div class="step-number-badge">05</div>
+          <div class="step-img-box">
+            <img src="assets/brick_kiln_fire.jpg" alt="Pembakaran Bata" loading="lazy">
+          </div>
+          <h4>Pembakaran</h4>
+          <p>Proses pembakaran menggunakan campuran sekam padi dan abu sebagai bahan bakar.</p>
+        </div>
+
+        <!-- Step 06 -->
+        <div class="process-step-card">
+          <div class="step-number-badge">06</div>
+          <div class="step-img-box">
+            <img src="assets/two_bricks_stack.jpg" alt="Bata Siap Digunakan" loading="lazy">
+          </div>
+          <h4>Bata Siap Digunakan</h4>
+          <p>Bata merah berkualitas siap untuk kebutuhan bangunan Anda.</p>
+        </div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>&copy; 2025 BAMEDAN – Bata Merah Indonesia. All Rights Reserved.</p>
+  </section>
+
+  <!-- ====================================================
+       7. SECTION: INOVASI DARI BAHAN DI SEKITAR (Diagram)
+       ==================================================== -->
+  <section class="innovation-section" id="inovasi">
+    <div class="container innovation-grid">
+      
+      <div class="innovation-text">
+        <h2>INOVASI DARI BAHAN<br>DI SEKITAR</h2>
+        <p>
+          Dalam proses produksi, BAMEDAN mengembangkan pemanfaatan sekam padi dan abu sebagai bagian dari proses pembakaran bata. Inovasi ini menjadi salah satu karakter dalam proses produksi Bata Merah Tiudan.
+        </p>
+      </div>
+
+      <div class="diagram-container">
+        <!-- Main Sequence Row -->
+        <div class="diagram-main-flow">
+          <!-- Node 1 -->
+          <div class="diagram-node">
+            <div class="node-circle">
+              <img src="assets/brick_clay_soil.jpg" alt="Tanah Liat">
+            </div>
+            <span class="node-label">Tanah Liat</span>
+          </div>
+
+          <div class="diagram-arrow"><i class="fas fa-arrow-right"></i></div>
+
+          <!-- Node 2 -->
+          <div class="diagram-node">
+            <div class="node-circle">
+              <img src="assets/brick_molding_step.jpg" alt="Pembentukan">
+            </div>
+            <span class="node-label">Pembentukan</span>
+          </div>
+
+          <div class="diagram-arrow"><i class="fas fa-arrow-right"></i></div>
+
+          <!-- Node 3 -->
+          <div class="diagram-node">
+            <div class="node-circle icon-node" style="color: #F6C358;">
+              <i class="fas fa-sun"></i>
+            </div>
+            <span class="node-label">Pengeringan</span>
+          </div>
+
+          <div class="diagram-arrow"><i class="fas fa-arrow-right"></i></div>
+
+          <!-- Node 4 (Target for fuel input) -->
+          <div class="diagram-node">
+            <div class="node-circle icon-node" style="color: #FF5722; border-color: #FF5722;">
+              <i class="fas fa-fire"></i>
+            </div>
+            <span class="node-label">Pembakaran</span>
+          </div>
+
+          <div class="diagram-arrow"><i class="fas fa-arrow-right"></i></div>
+
+          <!-- Node 5 -->
+          <div class="diagram-node">
+            <div class="node-circle">
+              <img src="assets/two_bricks_stack.jpg" alt="Bata Merah">
+            </div>
+            <span class="node-label">Bata Merah</span>
+          </div>
+        </div>
+
+        <!-- Branch Fuel Inputs Row -->
+        <div class="diagram-branch-flow">
+          <div class="diagram-node">
+            <div class="node-circle">
+              <img src="assets/sekam_padi.jpg" alt="Sekam Padi">
+            </div>
+            <span class="node-label">Sekam Padi</span>
+          </div>
+
+          <div class="diagram-arrow" style="transform: rotate(-90deg);"><i class="fas fa-arrow-right"></i></div>
+
+          <div class="diagram-node">
+            <div class="node-circle">
+              <img src="assets/abu_sekam.jpg" alt="Abu Campuran">
+            </div>
+            <span class="node-label">Abu</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       8. SECTION: DI BALIK PRODUKSI BAMEDAN (Gallery)
+       ==================================================== -->
+  <section class="gallery-section" id="galeri">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-title">DI BALIK PRODUKSI BAMEDAN</h2>
+      </div>
+
+      <div class="gallery-photo-grid">
+        <div class="gallery-thumb-box">
+          <img src="assets/brick_clay_soil.jpg" alt="Olahan Tanah Liat" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/brick_molding_step.jpg" alt="Pencetakan Presisi" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/brick_drying_field.jpg" alt="Penjemuran Terbuka" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/sekam_padi.jpg" alt="Bahan Bakar Sekam Padi" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/brick_kiln_fire.jpg" alt="Proses Pembakaran Tungku" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/brick_kiln_stack.jpg" alt="Penataan Bata di Tungku" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/brick_workers.jpg" alt="Pengrajin Bata BAMEDAN" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/hero_bricks_stack.jpg" alt="Stok Bata Merah Matang" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/truck_loading_bricks.jpg" alt="Pemuatan dan Pengiriman Armada" loading="lazy">
+        </div>
+        <div class="gallery-thumb-box">
+          <img src="assets/abu_sekam.jpg" alt="Campuran Abu Pembakaran" loading="lazy">
+        </div>
+      </div>
+
+      <div class="gallery-btn-wrapper">
+        <a href="#produk" class="btn-gallery-pill">
+          <i class="far fa-images"></i> Lihat Galeri Lengkap
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       9. SECTION: DIPRODUKSI DI TIUDAN & CARA PEMESANAN
+       ==================================================== -->
+  <section class="order-info-section" id="pemesanan">
+    <div class="container order-info-grid">
+      
+      <!-- Left: Location Box with Map -->
+      <div class="location-box">
+        <div>
+          <h3>DIPRODUKSI DI TIUDAN</h3>
+          <p>Dari Tiudan, Gondang, Tulungagung untuk kebutuhan pembangunan Anda.</p>
+          
+          <div class="location-address-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Tiudan</strong>
+              <span>Kecamatan Gondang, Kabupaten Tulungagung, Jawa Timur</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Map Container -->
+        <div id="tiudan-map" class="map-view-container"></div>
+      </div>
+
+      <!-- Right: How to Order -->
+      <div class="how-to-order-box">
+        <h3>CARA PEMESANAN</h3>
+        
+        <div class="order-steps-list">
+          <!-- Step 1 -->
+          <div class="order-step-item">
+            <div class="order-step-icon">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="order-step-info">
+              <span class="step-counter">01</span>
+              <h4>Hubungi Kami</h4>
+              <p>Klik tombol WhatsApp untuk menghubungi tim kami.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="order-step-item">
+            <div class="order-step-icon">
+              <i class="fas fa-clipboard-list"></i>
+            </div>
+            <div class="order-step-info">
+              <span class="step-counter">02</span>
+              <h4>Sampaikan Kebutuhan</h4>
+              <p>Berikan informasi jumlah bata yang dibutuhkan dan lokasi pengiriman Anda.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="order-step-item">
+            <div class="order-step-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <div class="order-step-info">
+              <span class="step-counter">03</span>
+              <h4>Konfirmasi Pesanan</h4>
+              <p>Tim BAMEDAN akan memberikan informasi harga, ketersediaan, dan pengiriman.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20ingin%20pesan%20bata%20merah%20Tiudan." target="_blank" class="btn-full-wa wa-link">
+          <i class="fab fa-whatsapp"></i> Pesan Bata Sekarang via WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================
+       10. CTA BANNER
+       ==================================================== -->
+  <section class="cta-banner-section">
+    <div class="container cta-banner-wrapper">
+      <div class="cta-banner-text">
+        <h3>Bangun dengan Bata Merah Tiudan.</h3>
+        <p>Butuh bata merah untuk rumah, renovasi, atau kebutuhan proyek?</p>
+      </div>
+      <a href="https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20mau%20tanya%20harga%20bata%20merah%20Tiudan." target="_blank" class="btn-white-pill wa-link">
+        <i class="fab fa-whatsapp"></i> Tanya Harga via WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       11. FOOTER
+       ==================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        
+        <!-- Col 1: Brand -->
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="logo-icon">
+              <i class="fas fa-cubes"></i>
+            </div>
+            <div class="logo-text-group">
+              <span class="logo-title">BAMEDAN</span>
+              <span class="logo-subtitle">BATA MERAH TIUDAN</span>
+            </div>
+          </div>
+          <p>
+            Produsen bata merah asli Tiudan, Gondang, Tulungagung. Bertekstur padat, kokoh, dan menggunakan inovasi ramah lingkungan.
+          </p>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul class="footer-menu">
+            <li><a href="#hero">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#proses">Proses Produksi</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#pemesanan">Pemesanan</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Contact -->
+        <div class="footer-col">
+          <h4>Hubungi Kami</h4>
+          <div class="footer-contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <span id="footer-wa-display">0857-8481-1125</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-instagram"></i>
+            <a href="https://www.instagram.com/bamedan33" target="_blank" style="color: inherit;">@bamedan33</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Tiudan, Gondang, Tulungagung</span>
+          </div>
+        </div>
+
+        <!-- Col 4: Operational Hours -->
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <p style="font-size: 0.88rem; color: #C2B6AE; line-height: 1.6;">
+            Senin - Minggu<br>
+            <strong>07:00 - 17:00 WIB</strong>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2025 BAMEDAN – Bata Merah Tiudan. All Rights Reserved.</p>
+      </div>
     </div>
   </footer>
 
-  <!-- Sticky WhatsApp CTA Button -->
-  <a href="#" class="sticky-wa-btn wa-link" id="sticky-wa" target="_blank">
-    <div class="sticky-wa-pulse"></div>
+  <!-- Sticky Floating WhatsApp Action Button -->
+  <a href="https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20mau%20pesan%20bata%20merah." target="_blank" class="sticky-wa-floating wa-link" title="Chat via WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
 
-  <!-- JavaScript Core Logic -->
+  <!-- ====================================================
+       12. JAVASCRIPT LOGIC & MAP INITIALIZATION
+       ==================================================== -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      // 1. Fetch config.json to load stats and followers dynamically
+    document.addEventListener("DOMContentLoaded", function() {
+      // 1. Fetch config.json dynamically
       fetch("config.json")
-        .then(response => {
-          if (!response.ok) {
-            throw new Error("Gagal memuat config.json");
-          }
-          return response.json();
-        })
-        .then(data => {
-          // Update Statistics UI
-          document.getElementById("stat-posts").textContent = data.statistics.posts;
-          document.getElementById("stat-followers").textContent = data.statistics.followers;
-          document.getElementById("stat-following").textContent = data.statistics.following;
+        .then(res => res.json())
+        .then(config => {
+          if (config.whatsapp) {
+            const waNumber = config.whatsapp.number;
+            const waMsg = encodeURIComponent(config.whatsapp.default_message || "Halo BAMEDAN");
+            const waUrl = `https://wa.me/${waNumber}?text=${waMsg}`;
+            
+            document.querySelectorAll(".wa-link").forEach(el => {
+              el.href = waUrl;
+            });
 
-          // Update WhatsApp Links
-          const waHref = `https://wa.me/${data.whatsapp_number}?text=${encodeURIComponent(data.whatsapp_message)}`;
-          
-          document.querySelectorAll(".wa-link").forEach(link => {
-            link.href = waHref;
-          });
-
-          const waLinkText = document.querySelector(".wa-link-text");
-          if (waLinkText) {
-            waLinkText.href = waHref;
-          }
-
-          // Populate Followers Avatars
-          const avatarsContainer = document.getElementById("followers-avatars");
-          const namesContainer = document.getElementById("follower-names");
-          
-          avatarsContainer.innerHTML = "";
-          
-          const namesList = [];
-          data.followers_highlight.forEach((follower, index) => {
-            // Create avatar node
-            const avatarDiv = document.createElement("div");
-            avatarDiv.className = "avatar";
-            avatarDiv.style.backgroundColor = follower.color || "#C62828";
-            avatarDiv.textContent = follower.avatar_text;
-            avatarDiv.title = `@${follower.username}`;
-            avatarsContainer.appendChild(avatarDiv);
-
-            // Add username to display text (only first two, others in "+14 lainnya")
-            if (index < 2) {
-              namesList.push(`@${follower.username}`);
+            const waDisplay = document.getElementById("footer-wa-display");
+            if (waDisplay && config.whatsapp.display_number) {
+              waDisplay.textContent = config.whatsapp.display_number;
             }
-          });
-
-          namesContainer.textContent = namesList.join(" dan ");
+          }
         })
-        .catch(error => {
-          console.error("Error loading config:", error);
-          // Fallback static values in case fetch fails
-          document.getElementById("stat-posts").textContent = "1+";
-          document.getElementById("stat-followers").textContent = "20+";
-          document.getElementById("stat-following").textContent = "14+";
-          document.getElementById("follower-names").textContent = "@nasgor.mawut1 dan @dw_mghfrh";
-          
-          const defaultWa = "https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20mau%20pesan%20bata%20merah";
-          document.querySelectorAll(".wa-link").forEach(link => link.href = defaultWa);
+        .catch(err => console.log("Config load info:", err));
+
+      // 2. Mobile Menu Toggle
+      const menuToggle = document.getElementById("menu-toggle");
+      const mainNav = document.getElementById("main-nav");
+      if (menuToggle && mainNav) {
+        menuToggle.addEventListener("click", () => {
+          mainNav.classList.toggle("show");
+        });
+      }
+
+      // 3. Active Nav Link on Scroll
+      const navLinks = document.querySelectorAll(".nav-link");
+      const sections = document.querySelectorAll("section[id]");
+
+      window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop - 120;
+          if (window.scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+          }
         });
 
-      // 2. Control Header and Sticky WhatsApp Button Visibility on Scroll
-      const header = document.getElementById("main-header");
-      const stickyWa = document.getElementById("sticky-wa");
-
-      // Initially slide down navigation header after page load
-      setTimeout(() => {
-        header.classList.add("visible");
-      }, 300);
-
-      window.addEventListener("scroll", function () {
-        const scrollY = window.scrollY;
-
-        // Show/hide sticky WA button after scrolling 400px (past hero)
-        if (scrollY > 400) {
-          stickyWa.classList.add("visible");
-        } else {
-          stickyWa.classList.remove("visible");
-        }
-
-        // Adjust floating header background/styling slightly on scroll for readability
-        if (scrollY > 50) {
-          header.style.padding = "10px 24px";
-          header.style.background = "rgba(255, 255, 255, 0.92)";
-        } else {
-          header.style.padding = "12px 32px";
-          header.style.background = "var(--glass-bg)";
-        }
+        navLinks.forEach(link => {
+          link.classList.remove("active");
+          if (link.getAttribute("href") === `#${current}`) {
+            link.classList.add("active");
+          }
+        });
       });
+
+      // 4. Initialize Interactive Leaflet Map for Tiudan, Gondang, Tulungagung
+      try {
+        // Coordinates for Tiudan, Gondang, Tulungagung
+        const tiudanCoords = [-7.9942, 111.9056];
+        const map = L.map('tiudan-map', {
+          center: tiudanCoords,
+          zoom: 13,
+          zoomControl: false,
+          scrollWheelZoom: false
+        });
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap'
+        }).addTo(map);
+
+        // Custom Terracotta Marker
+        const customIcon = L.divIcon({
+          className: 'custom-map-pin',
+          html: `<div style="background-color: #842617; width: 34px; height: 34px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px;"><i class="fas fa-cubes"></i></div>`,
+          iconSize: [34, 34],
+          iconAnchor: [17, 17]
+        });
+
+        L.marker(tiudanCoords, { icon: customIcon })
+          .addTo(map)
+          .bindPopup("<b>BAMEDAN</b><br>Bata Merah Tiudan, Gondang, Tulungagung")
+          .openPopup();
+      } catch(e) {
+        console.error("Map initialization:", e);
+      }
     });
   </script>
 </body>

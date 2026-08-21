@@ -157,12 +157,13 @@ a {
 }
 
 .footer-logo-img {
-  height: 52px;
-  max-width: 240px;
-  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
-  background: #FFFFFF;
-  padding: 6px 12px;
-  border-radius: var(--radius-sm);
+  height: 48px;
+  width: auto;
+  max-width: 220px;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  display: block;
 }
 
 .main-nav ul {

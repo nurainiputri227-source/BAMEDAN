@@ -6,13 +6,13 @@
   <title>BAMEDAN – Bata Merah Tiudan, Gondang, Tulungagung</title>
   
   <!-- SEO & Meta Tags -->
-  <meta name="description" content="BAMEDAN memproduksi Bata Merah Tiudan berkualitas tinggi dari tanah liat pilihan dengan inovasi pemanfaatan sekam padi dan abu dalam proses pembakaran di Gondang, Tulungagung.">
+  <meta name="description" content="BAMEDAN memproduksi Bata Merah Tiudan berkualitas tinggi dari tanah liat pilihan dengan inovasi pemanfaatan abu limbah dan sekam padi dalam proses pembakaran di Gondang, Tulungagung.">
   <meta name="keywords" content="Bata Merah Tiudan, BAMEDAN, Bata Merah Tulungagung, Bata Merah Gondang, Supplier Bata Merah, Pabrik Bata Merah Jawa Timur">
   <meta name="author" content="BAMEDAN">
   
   <!-- Open Graph -->
   <meta property="og:title" content="BAMEDAN – Bata Merah Tiudan Tulungagung">
-  <meta property="og:description" content="Dibuat dari Tanah, Tumbuh dari Inovasi. Bata merah berkualitas dari Tiudan, Gondang, Tulungagung.">
+  <meta property="og:description" content="Bata Kuat, Bangunan Heba. Bata merah berkualitas dari Tiudan, Gondang, Tulungagung.">
   <meta property="og:image" content="assets/hero_bricks_stack.jpg">
   <meta property="og:type" content="website">
 
@@ -70,10 +70,10 @@
   <section class="hero-section" id="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <h1>BATA MERAH<br>TIUDAN</h1>
-        <span class="script-font">Dibuat dari Tanah, Tumbuh dari Inovasi.</span>
+        <h1>BAMEDAN<br><span style="font-size: 0.88em; color: var(--color-primary);">BATA MERAH TIUDAN</span></h1>
+        <span class="script-font">Bata Kuat, Bangunan Hebat</span>
         <p class="hero-description">
-          Bata merah produksi Tiudan, Gondang, Tulungagung yang dibuat dari tanah liat dengan inovasi pemanfaatan sekam padi dan abu dalam proses pembakaran.
+          Bata merah produksi Tiudan, Gondang, Tulungagung yang dibuat dari tanah liat dengan inovasi pemanfaatan abu limbah dan sekam padi dalam proses pembakaran.
         </p>
         <div class="hero-buttons">
           <a href="https://wa.me/6285784811125?text=Halo%20BAMEDAN%2C%20saya%20ingin%20tanya%20harga%20dan%20ketersediaan%20Bata%20Merah%20Tiudan." target="_blank" class="btn-primary-wa wa-link">
@@ -124,8 +124,8 @@
             <div class="about-card-icon">
               <i class="fas fa-seedling"></i>
             </div>
-            <h4>Pemanfaatan Sekam</h4>
-            <p>Sekam padi dimanfaatkan dalam proses pembakaran bata.</p>
+            <h4>Pemanfaatan Abu Limbah</h4>
+            <p>Abu Limbah dimanfaatkan dalam proses pembuatan bahan bata, dengan dicampurkan dengan tanah liat.</p>
           </div>
           <!-- Card 3 -->
           <div class="about-card">
@@ -133,7 +133,7 @@
               <i class="fas fa-fire-alt"></i>
             </div>
             <h4>Inovasi Pembakaran</h4>
-            <p>Penggunaan campuran abu dan sekam menjadi bagian dari inovasi proses produksi.</p>
+            <p>Penggunaan sekam padi menjadi bagian dari inovasi proses produksi.</p>
           </div>
         </div>
       </div>
@@ -199,7 +199,7 @@
             <span class="why-num">04</span>
           </div>
           <h3>Fokus pada Bata Merah</h3>
-          <p>BAMEDAN fokus pada satu produk utama: bata merah.</p>
+          <p>BAMEDAN fokus pada satu produk utama yaitu bata merah.</p>
         </div>
       </div>
     </div>
@@ -363,7 +363,7 @@
       <div class="innovation-text">
         <h2>INOVASI DARI BAHAN<br>DI SEKITAR</h2>
         <p>
-          Dalam proses produksi, BAMEDAN mengembangkan pemanfaatan sekam padi dan abu sebagai bagian dari proses pembakaran bata. Inovasi ini menjadi salah satu karakter dalam proses produksi Bata Merah Tiudan.
+          Dalam proses produksi, BAMEDAN mengembangkan pemanfaatan abu hasil pembakaran dan abu dari limbah pabrik, serta sekam padi sebagai bagian dari proses pembakaran bata. Inovasi ini menjadi salah satu karakter dalam proses produksi Bata Merah Tiudan.
         </p>
       </div>
 
@@ -621,7 +621,15 @@
           </div>
           <div class="footer-contact-item">
             <i class="fab fa-instagram"></i>
-            <a href="https://www.instagram.com/bamedan33" target="_blank" style="color: inherit;">@bamedan33</a>
+            <a href="https://www.instagram.com/bamedan33" id="footer-ig-link" target="_blank" style="color: inherit;">@bamedan33</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-facebook"></i>
+            <a href="https://www.facebook.com/" id="footer-fb-link" target="_blank" style="color: inherit;">Bamedan N</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-tiktok"></i>
+            <a href="https://www.tiktok.com/@batamerahtiudan" id="footer-tiktok-link" target="_blank" style="color: inherit;">@batamerahtiudan</a>
           </div>
           <div class="footer-contact-item">
             <i class="fas fa-map-marker-alt"></i>
@@ -674,6 +682,24 @@
             const waDisplay = document.getElementById("footer-wa-display");
             if (waDisplay && config.whatsapp.display_number) {
               waDisplay.textContent = config.whatsapp.display_number;
+            }
+          }
+
+          if (config.social_media) {
+            const igEl = document.getElementById("footer-ig-link");
+            if (igEl && config.social_media.instagram) {
+              igEl.href = config.social_media.instagram.url || igEl.href;
+              igEl.textContent = config.social_media.instagram.display || igEl.textContent;
+            }
+            const fbEl = document.getElementById("footer-fb-link");
+            if (fbEl && config.social_media.facebook) {
+              fbEl.href = config.social_media.facebook.url || fbEl.href;
+              fbEl.textContent = config.social_media.facebook.display || fbEl.textContent;
+            }
+            const ttEl = document.getElementById("footer-tiktok-link");
+            if (ttEl && config.social_media.tiktok) {
+              ttEl.href = config.social_media.tiktok.url || ttEl.href;
+              ttEl.textContent = config.social_media.tiktok.display || ttEl.textContent;
             }
           }
         })

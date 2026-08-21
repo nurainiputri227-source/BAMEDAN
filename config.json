@@ -2,7 +2,7 @@
   "brand": {
     "name": "BAMEDAN",
     "tagline": "Bata Merah Tiudan",
-    "slogan": "Dibuat dari Tanah, Tumbuh dari Inovasi.",
+    "slogan": "Bata Kuat, Bangunan Hebat",
     "location": "Tiudan, Gondang, Tulungagung, Jawa Timur",
     "full_address": "Tiudan, Kecamatan Gondang, Kabupaten Tulungagung, Jawa Timur",
     "operational_hours": "Senin - Minggu: 07:00 - 17:00 WIB"
@@ -12,8 +12,21 @@
     "display_number": "0857-8481-1125",
     "default_message": "Halo BAMEDAN, saya ingin tanya harga dan ketersediaan Bata Merah Tiudan."
   },
-  "instagram": {
-    "handle": "bamedan33",
-    "url": "https://www.instagram.com/bamedan33"
+  "social_media": {
+    "instagram": {
+      "handle": "bamedan33",
+      "display": "@bamedan33",
+      "url": "https://www.instagram.com/bamedan33"
+    },
+    "facebook": {
+      "handle": "Bamedan N",
+      "display": "Bamedan N",
+      "url": "https://www.facebook.com/"
+    },
+    "tiktok": {
+      "handle": "batamerahtiudan",
+      "display": "@batamerahtiudan",
+      "url": "https://www.tiktok.com/@batamerahtiudan"
+    }
   }
 }

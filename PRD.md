@@ -20,12 +20,12 @@
 ## 2. Latar Belakang & Narasi Bisnis
 
 ### Latar Belakang
-BAMEDAN merupakan usaha produksi Bata Merah Tiudan yang berlokasi di desa sentra pengrajin bata: **Tiudan, Gondang, Tulungagung**. Usaha ini memproduksi bata merah dengan bahan dasar tanah liat berkualitas tinggi yang dipadukan dengan inovasi teknik pembakaran memanfaatkan campuran sekam padi dan abu. 
+BAMEDAN merupakan usaha produksi Bata Merah Tiudan yang berlokasi di desa sentra pengrajin bata: **Tiudan, Gondang, Tulungagung**. Usaha ini memproduksi bata merah dengan bahan dasar tanah liat berkualitas tinggi yang dipadukan dengan inovasi teknik pembakaran memanfaatkan abu limbah dan sekam padi. 
 
 ### Karakteristik & Nilai Unggulan
 1. **Produksi Lokal Otentik**: Dibuat langsung di sentra bata merah Tiudan, Tulungagung dengan tenaga pengrajin berpengalaman.
 2. **Berbasis Tanah Liat Pilihan**: Menggunakan tanah liat bertekstur padat dan bebas kerikil untuk kekuatan tekan optimal.
-3. **Inovasi Pembakaran Ramah Sekitar**: Pemanfaatan sekam padi dan abu menghasilkan panas stabil dan merata pada tungku pembakaran.
+3. **Inovasi Pembakaran Ramah Sekitar**: Pemanfaatan abu limbah dan sekam padi menghasilkan panas stabil dan merata pada tungku pembakaran.
 4. **Fokus pada Satu Produk Utama**: Dedikasi spesialis pada produksi bata merah press dan bakar berkualitas.
 
 ---

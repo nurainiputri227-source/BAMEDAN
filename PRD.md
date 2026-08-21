@@ -78,13 +78,13 @@ graph TD
      - `04` **Fokus pada Bata Merah** (Fokus spesialis pada satu produk utama)
 
 5. **Section: Produk BAMEDAN & Kotak Pemesanan**:
-   - **Kartu Kiri (Warna Terakota Merah)**: Menampilkan foto produk bata bertumpuk, label *PRODUK BAMEDAN - BATA MERAH*, dan kartu spesifikasi (*Bahan utama: Tanah liat*, *Proses: Pembentukan → Pengeringan → Pembakaran*, *Lokasi: Tiudan, Gondang, Tulungagung*).
+   - **Kartu Kiri (Warna Terakota Merah)**: Menampilkan foto produk bata bertumpuk, label *PRODUK BAMEDAN - BATA MERAH*, dan kartu spesifikasi (*Bahan utama: Tanah liat*, *Proses: Pencetakan → Pengeringan → Pembakaran*, *Lokasi: Tiudan, Gondang, Tulungagung*).
    - **Kartu Kanan (Warna Krem Bersih)**: Judul *Butuh Bata Merah?*, tombol pesan WA, 4 checklist kepuasan (*Respon cepat, Harga bersaing, Pengiriman aman, Siap melayani Anda*), dan foto palet bata tersusun rapi.
 
 6. **Section: Dari Tanah Menjadi Bata (Proses Produksi)**:
    - 6 kartu tahapan produksi berfoto:
      - `01` **Persiapan Tanah**: Pemilihan tanah liat terbaik.
-     - `02` **Pembentukan Bata**: Pencetakan bata dengan dimensi presisi.
+     - `02` **Pencetakan Bata**: Pencetakan bata dengan dimensi presisi.
      - `03` **Pengeringan**: Penjemuran alami di bawah sinar matahari.
      - `04` **Persiapan Pembakaran**: Penataan bata mentah di dalam tungku.
      - `05` **Pembakaran**: Pembakaran suhu tinggi dengan sekam dan abu.
@@ -93,7 +93,7 @@ graph TD
 7. **Section: Inovasi Dari Bahan Di Sekitar**:
    - Background gelap elegan (*Charcoal Brown*).
    - Diagram alur proses interaktif:
-     - Alur utama: `Tanah Liat` ➔ `Pembentukan` ➔ `Pengeringan` ➔ `Pembakaran` ➔ `Bata Merah`.
+     - Alur utama: `Tanah Liat` ➔ `Pencetakan` ➔ `Pengeringan` ➔ `Pembakaran` ➔ `Bata Merah`.
      - Input bahan bakar: `Sekam Padi` & `Abu` yang bermuara ke tahap `Pembakaran`.
 
 8. **Section: Di Balik Produksi BAMEDAN (Galeri)**:
